@@ -52,13 +52,17 @@ public class TestFinanceLogin {
           WebElement Taxes = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//span[normalize-space()='Taxes']")));
           Taxes.click();
 
-
-
           System.out.println("Verify navigation to tax type page ");
           WebElement taxTypesLink = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//span[normalize-space()='Tax Types']")));
           taxTypesLink.click();
 
+          System.out.println("Check the functionality of the add tax type button");
+          WebElement AddTaxTypesButton = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//button[normalize-space()='Add Tax Type']")));
+          AddTaxTypesButton.click();
 
+          System.out.println("Verify entering Tax Type name");
+          WebElement TaxTypeName = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("")));
+          TaxTypeName.sendKeys("Income  Tax");
 
 
 
